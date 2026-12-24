@@ -1,18 +1,26 @@
-# 💫 About Me:
-🚀 Hi, I'm Emre!<br><br>I'm a passionate Software Developer focused on building clean, functional, and user-centric web applications. Currently, I'm deep-diving into Modern Web Technologies and preparing for Engineering studies to take my technical skills to the next level.<br><br>🛠️ Currently working on: Digital branding and QR menu systems (Galatta 1950 project).<br><br>💻 Tech Stack: HTML5, CSS3, JavaScript, Lua.<br><br>🎯 Goal: Studying for Computer Engineering and building scalable web solutions.<br><br>⚡ Fun Fact: When I'm not coding, you'll probably find me exploring atmospheric worlds in games or fine-tuning my Steam profile aesthetics.
+# Emre Gürel
 
+**Junior Software Developer** · Istanbul, Türkiye · [LinkedIn ↗](https://www.linkedin.com/in/emre-g%C3%BCrel-85203838b)
 
-## 🌐 Socials:
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCW3AAk2nVI1_LIyLt1UQ3vQ) 
+I build web applications for local businesses and test AI voice assistants at Vaice.ai. One question I like working on is what happens to a customer’s call when a service goes offline.
 
-# 💻 Tech Stack:
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SnowConex&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=SnowConex&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SnowConex&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![JavaScript](https://img.shields.io/badge/JavaScript-172334?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-172334?style=flat-square&logo=html5&logoColor=FF7958) ![CSS](https://img.shields.io/badge/CSS-172334?style=flat-square&logo=css&logoColor=69B7FF) ![MySQL](https://img.shields.io/badge/MySQL-172334?style=flat-square&logo=mysql&logoColor=79CBFF) ![n8n](https://img.shields.io/badge/n8n-172334?style=flat-square&logo=n8n&logoColor=FF7890) ![Git](https://img.shields.io/badge/Git-172334?style=flat-square&logo=git&logoColor=FF896B)
 
----
-[![](https://komarev.com/ghpvc/?username=SnowConex&icon=0&color=0)](https://visitcount.itsvg.in)
+## Selected client work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What I built |
+| :--- | :--- |
+| **[Galatta 1950 Karaköy](https://github.com/emre-gurel/galatta-1950)** | A responsive restaurant website where guests can browse the menu, read the restaurant’s story and find contact details. |
+| **Lina’s Coo Coffee** | A mobile menu that customers open by scanning a QR code at the café. |
+
+Both clients put these projects into use. My work across the two projects included an admin panel, database integration, category filters and multilingual support.
+
+## Automation and testing
+
+As a software and automation intern at **Vaice.ai**, I test voice workflows, document how they respond to outages and report my findings to the team. I also prepared a plan for switching to backup infrastructure during an outage.
+
+- **Voice and automation** · n8n, Vapi, Retell AI, ElevenLabs and APIs
+- **Data** · MySQL, SQLite, SQL joins and CRUD operations
+- **Development** · Git, GitHub and Vercel
+
+I’m open to junior roles and internships in software development, automation and testing. [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/emre-g%C3%BCrel-85203838b)
