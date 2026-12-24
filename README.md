@@ -1,7 +1,7 @@
 <img src="./profile-header.svg" width="100%" alt="Emre Gürel — Junior Software Developer based in Istanbul, Türkiye">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emre-g%C3%BCrel-85203838b"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-65E6D2?style=flat-square&labelColor=111C32" height="23"></a>
+  <a href="https://www.linkedin.com/in/emre-gurel/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-65E6D2?style=flat-square&labelColor=111C32" height="23"></a>
   <a href="https://github.com/emre-gurel/galatta-1950"><img alt="View featured project" src="https://img.shields.io/badge/Featured-Galatta_1950-93BDFF?style=flat-square&labelColor=111C32" height="23"></a>
 </p>
 
@@ -38,4 +38,4 @@ At **Vaice.ai**, I work with `n8n`, Vapi, Retell AI and ElevenLabs. During my in
 
 ---
 
-**Open to junior roles and internships** in software development, automation and testing. [Let’s connect ↗](https://www.linkedin.com/in/emre-g%C3%BCrel-85203838b)
+**Open to junior roles and internships** in software development, automation and testing. [Let’s connect ↗](https://www.linkedin.com/in/emre-gurel/)
